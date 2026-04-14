@@ -19,7 +19,7 @@ mcp-server-open-deep-research-clone = "mcp_server_open_deep_research_clone.start
 
 [dependency-groups]
 dev = [
-    "pytest>=8.3.1",
+    "pytest>=9.0.3",
     "pytest-asyncio>=0.23.8",
     "pytest-repeat>=0.9.3",
     "pyright>=1.1.389",
