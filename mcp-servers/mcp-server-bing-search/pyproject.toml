@@ -15,7 +15,7 @@ dependencies = [
 ]
 
 [dependency-groups]
-dev = ["pyright>=1.1.389", "pytest>=8.0", "pytest-asyncio>=0.25"]
+dev = ["pyright>=1.1.389", "pytest>=9.0.3", "pytest-asyncio>=0.25"]
 
 [tool.uv]
 package = true

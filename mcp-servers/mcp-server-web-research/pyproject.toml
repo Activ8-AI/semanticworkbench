@@ -19,7 +19,7 @@ mcp-server-web-research = "mcp_server_web_research.start:main"
 
 [dependency-groups]
 dev = [
-    "pytest>=8.3.1",
+    "pytest>=9.0.3",
     "pytest-asyncio>=0.23.8",
     "pytest-repeat>=0.9.3",
     "pyright>=1.1.389",
